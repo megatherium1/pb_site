@@ -1,6 +1,6 @@
 /* =============================================================
    ProjBox marketing site — main.js
-   - Video modal (opened by Watch Demo CTA + hero poster)
+   - Video modal (opened by Watch Demo)
    - Screenshot lightbox for proof cards
    - Mobile nav toggle
    - Scroll fade-in via IntersectionObserver (reduced-motion aware)
@@ -65,8 +65,10 @@
     var iframe  = modal.querySelector("iframe");
     var closeEl = modal.querySelector("[data-video-close]");
     var triggers = document.querySelectorAll("[data-video-open]");
+    var activeTrigger = null;
 
-    function open() {
+    function open(trigger) {
+      activeTrigger = trigger;
       iframe.setAttribute("src", toEmbedUrl(DEMO_VIDEO_URL));
       modal.classList.add("is-open");
       modal.setAttribute("aria-hidden", "false");
@@ -79,13 +81,15 @@
       modal.setAttribute("aria-hidden", "true");
       document.body.classList.remove("pb-no-scroll");
       // Clearing src stops playback in the iframe
-      iframe.setAttribute("src", "");
+      iframe.removeAttribute("src");
+      if (activeTrigger) activeTrigger.focus();
+      activeTrigger = null;
     }
 
     triggers.forEach(function (t) {
       t.addEventListener("click", function (e) {
         e.preventDefault();
-        open();
+        open(t);
       });
     });
 
@@ -126,7 +130,7 @@
       if (!cardImage || !cardTitle || !cardDescription) return;
 
       activeTrigger = trigger;
-      image.setAttribute("src", cardImage.currentSrc || cardImage.src);
+      image.setAttribute("src", trigger.getAttribute("data-proof-open") || cardImage.currentSrc || cardImage.src);
       image.setAttribute("alt", cardImage.getAttribute("alt") || "");
       title.textContent = cardTitle.textContent;
       description.textContent = cardDescription.textContent;
@@ -140,7 +144,7 @@
       modal.classList.remove("is-open");
       modal.setAttribute("aria-hidden", "true");
       document.body.classList.remove("pb-no-scroll");
-      image.setAttribute("src", "");
+      image.removeAttribute("src");
       image.setAttribute("alt", "");
       title.textContent = "";
       description.textContent = "";

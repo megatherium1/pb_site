@@ -17,8 +17,8 @@
   <meta name="description" content="A local desktop app for Windows and macOS that turns your file changes into understandable project history. Every change, every version, explained in plain English." />
   <meta name="theme-color" content="#0c0e22" />
 
-  <link rel="icon" type="image/png" href="assets/branding/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/branding/favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/branding/icon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/branding/touch-icon.png" />
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type"        content="website" />
@@ -37,9 +37,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600&display=swap" rel="stylesheet" />
 
   <style>
-    /* ── Header override: tighter padding so banner feels full ── */
-    .pb-header__inner { padding: 11px 0; }
-
     /* ── Wordmark base ────────────────────────────────────────── */
     .pb-brand--wordmark { gap: 12px; }
     .pb-brand--wordmark .pb-brand__mark {
@@ -173,7 +170,7 @@
     <div class="pb-container pb-header__inner">
       <a class="pb-brand pb-brand--wordmark" href="/" aria-label="ProjBox home">
         <span class="pb-brand__mark-halo">
-          <img class="pb-brand__mark" src="assets/branding/Logo.png" alt="" width="36" height="36" />
+          <img class="pb-brand__mark" src="assets/branding/mark.webp" alt="" width="36" height="36" />
         </span>
         <span class="pb-wordmark pb-wordmark--sweep" role="img" aria-label="ProjBox">
           <span class="pb-wordmark__glyph">P</span>
@@ -226,7 +223,7 @@
         <a href="/how-it-works.html">How It Works</a>
         <a href="/faq.html">FAQs</a>
         <a href="/privacy.html">Privacy</a>
-        <a class="pb-btn pb-btn--primary" href="#access">Get Early Access</a>
+        <a class="pb-btn pb-btn--primary" href="/download.html">Download</a>
       </nav>
     </div>
   </header>
@@ -273,9 +270,9 @@
             <button type="button" class="pb-poster" data-video-open
                     aria-label="Play 2-minute demo video">
               <span class="pb-poster__frame">
-                <img src="assets/screenshots/RightSideV4.png"
-                     alt="ProjBox app preview showing snapshots and a diff view."
-                     width="1200" height="800"
+                <img src="assets/screenshots/hero-poster.webp"
+                     alt="ProjBox comparing two versions of the same CSV file."
+                     width="1448" height="1086"
                      decoding="async" />
               </span>
               <span class="pb-poster__play" aria-hidden="true">
@@ -322,6 +319,36 @@
       </div>
     </section>
 
+    <section class="pb-section" id="how-it-works">
+      <div class="pb-container">
+        <div class="pb-fade-in">
+          <span class="pb-eyebrow">How it works</span>
+          <h2>Start with the folder you already use.</h2>
+        </div>
+        <div class="pb-howgrid">
+          <div class="pb-card pb-howcard pb-fade-in">
+            <span class="pb-howcard__num" aria-hidden="true">1</span>
+            <h3>Select a folder</h3>
+            <p>Choose an existing project folder. No reorganization required.</p>
+          </div>
+          <div class="pb-card pb-howcard pb-fade-in">
+            <span class="pb-howcard__num" aria-hidden="true">2</span>
+            <h3>Run a snapshot</h3>
+            <p>Save a version, keep working, then run another snapshot to compare.</p>
+          </div>
+          <div class="pb-card pb-howcard pb-fade-in">
+            <span class="pb-howcard__num" aria-hidden="true">3</span>
+            <h3>See what changed</h3>
+            <p>Read the summary or open a file to see the exact changes.</p>
+          </div>
+        </div>
+        <div class="pb-workflow-links">
+          <a href="/how-it-works.html">Explore the walkthrough</a>
+          <button type="button" class="pb-btn pb-btn--ghost" data-video-open>Watch the 2-minute demo</button>
+        </div>
+      </div>
+    </section>
+
     <!-- ==========================================================
          EVERYTHING PROJBOX GIVES YOU
          ========================================================== -->
@@ -334,9 +361,9 @@
 
         <div class="pb-proof">
           <article class="pb-card pb-proofcard pb-fade-in">
-            <button type="button" class="pb-proofcard__media" data-proof-open
+            <button type="button" class="pb-proofcard__media" data-proof-open="assets/screenshots/1stBoxPhoto.png"
                     aria-label="Expand screenshot: See every snapshot at a glance">
-              <img src="assets/screenshots/1stBoxPhoto.png"
+              <img src="assets/screenshots/proof-1.webp"
                    alt="ProjBox snapshots list with summaries of changes."
                    loading="lazy" decoding="async" />
             </button>
@@ -347,22 +374,22 @@
           </article>
 
           <article class="pb-card pb-proofcard pb-fade-in">
-            <button type="button" class="pb-proofcard__media" data-proof-open
+            <button type="button" class="pb-proofcard__media" data-proof-open="assets/screenshots/2ndBoxPhoto.png"
                     aria-label="Expand screenshot: Inspect the exact change">
-              <img src="assets/screenshots/2ndBoxPhoto.png"
+              <img src="assets/screenshots/proof-2.webp"
                    alt="ProjBox built-in diff viewer showing exact changes between versions."
                    loading="lazy" decoding="async" />
             </button>
             <div class="pb-proofcard__body">
               <h3>Inspect the exact change</h3>
-              <p>A built-in Diff Viewer shows you exactly what changed in each your files.</p>
+              <p>A built-in Diff Viewer shows you what changed inside supported files.</p>
             </div>
           </article>
 
           <article class="pb-card pb-proofcard pb-fade-in">
-            <button type="button" class="pb-proofcard__media" data-proof-open
+            <button type="button" class="pb-proofcard__media" data-proof-open="assets/screenshots/3rdBoxPhoto.png"
                     aria-label="Expand screenshot: Ask your project what changed">
-              <img src="assets/screenshots/3rdBoxPhoto.png"
+              <img src="assets/screenshots/proof-3.webp"
                    alt="Local AI answering a question about recent project history."
                    loading="lazy" decoding="async" />
             </button>
@@ -373,9 +400,9 @@
           </article>
 
           <article class="pb-card pb-proofcard pb-fade-in">
-            <button type="button" class="pb-proofcard__media" data-proof-open
+            <button type="button" class="pb-proofcard__media" data-proof-open="assets/screenshots/4thBoxPhoto.png"
                     aria-label="Expand screenshot: Keep every version">
-              <img src="assets/screenshots/4thBoxPhoto.png"
+              <img src="assets/screenshots/proof-4.webp"
                    alt="Browsing past versions of a project preserved by ProjBox."
                    loading="lazy" decoding="async" />
             </button>
@@ -389,32 +416,10 @@
       </div>
     </section>
 
-    <!-- ==========================================================
-         HOW IT WORKS
-         ========================================================== -->
-    <section class="pb-section" id="how-it-works">
+    <section class="pb-section pb-home__closing">
       <div class="pb-container">
-        <div class="pb-fade-in">
-          <span class="pb-eyebrow">How it works</span>
-          <h2>Select a folder. Run a snapshot. See what changed, and when.</h2>
-        </div>
-        <div class="pb-howgrid">
-          <div class="pb-card pb-howcard pb-fade-in">
-            <span class="pb-howcard__num" aria-hidden="true">1</span>
-            <h3>Select a folder</h3>
-            <p>Choose any existing project folder. No reorganization required. </p>
-          </div>
-          <div class="pb-card pb-howcard pb-fade-in">
-            <span class="pb-howcard__num" aria-hidden="true">2</span>
-            <h3>Click "Run Snapshot"</h3>
-            <p>Capture a point-in-time record before or after important changes.</p>
-          </div>
-          <div class="pb-card pb-howcard pb-fade-in">
-            <span class="pb-howcard__num" aria-hidden="true">3</span>
-            <h3>See what changed</h3>
-            <p>Get clear summaries, diffs, and a saved version you can return to later.</p>
-          </div>
-        </div>
+        <h2>Try ProjBox on a folder you know.</h2>
+        <a class="pb-btn pb-btn--primary" href="/download.html">Download ProjBox</a>
       </div>
     </section>
 
@@ -427,8 +432,10 @@
     <div class="pb-container pb-footer__inner">
       <div class="pb-footer__links">
         <a href="/">Overview</a>
+        <a href="/download.html">Download</a>
         <a href="/faq.html">FAQs</a>
         <a href="/privacy.html">Privacy Policy</a>
+        <a href="mailto:matt@projbox.com">Contact</a>
       </div>
       <p class="pb-footer__trust">
         Runs 100% on your machine. No cloud. No account. No uploads.
@@ -446,8 +453,7 @@
       <button type="button" class="pb-modal__close" data-video-close aria-label="Close video">×</button>
       <iframe title="Introducing ProjBox: A Better Way to Understand your Changing Project Files (ProjBox.com)"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen
-              src=""></iframe>
+              allowfullscreen></iframe>
     </div>
   </div>
 
@@ -459,7 +465,7 @@
        aria-hidden="true">
     <div class="pb-image-modal__dialog">
       <button type="button" class="pb-modal__close" data-proof-close aria-label="Close expanded screenshot">×</button>
-      <img data-proof-modal-image src="" alt="" />
+      <img data-proof-modal-image alt="" />
       <div class="pb-image-modal__caption">
         <h3 id="proof-modal-title" data-proof-modal-title></h3>
         <p id="proof-modal-description" data-proof-modal-description></p>

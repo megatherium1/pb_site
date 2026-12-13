@@ -2,18 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <!-- ProjBox Download page — Windows pilot v0.1.0 available via public
-       GitHub Releases (megatherium1/projbox-downloads). macOS pending. -->
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <!-- noindex: discourage search engines from indexing this page until
-       real builds are publicly available. This is not security. -->
-  <meta name="robots" content="noindex, nofollow" />
   <title>Download — ProjBox</title>
-  <meta name="description" content="Download the ProjBox Windows pilot build. macOS installer coming soon for approved early-access users." />
+  <meta name="description" content="Download ProjBox for Windows or Mac with Apple Silicon. No account or access code required." />
   <meta name="theme-color" content="#0c0e22" />
 
-  <link rel="icon" type="image/png" href="assets/branding/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/branding/favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/branding/icon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/branding/touch-icon.png" />
 
   <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -24,7 +19,7 @@
     <div class="pb-container pb-header__inner">
       <a class="pb-brand pb-brand--wordmark" href="/" aria-label="ProjBox home">
         <span class="pb-brand__mark-halo">
-          <img class="pb-brand__mark" src="assets/branding/Logo.png" alt="" width="36" height="36" />
+          <img class="pb-brand__mark" src="assets/branding/mark.webp" alt="" width="36" height="36" />
         </span>
         <span class="pb-wordmark pb-wordmark--sweep" role="img" aria-label="ProjBox">
           <span class="pb-wordmark__glyph">P</span>
@@ -77,7 +72,7 @@
         <a href="/how-it-works.html">How It Works</a>
         <a href="/faq.html">FAQs</a>
         <a href="/privacy.html">Privacy</a>
-        <a class="pb-btn pb-btn--primary" href="/#access">Get Early Access</a>
+        <a class="pb-btn pb-btn--primary" href="/download.html" aria-current="page">Download</a>
       </nav>
     </div>
   </header>
@@ -85,8 +80,9 @@
   <main id="main" class="pb-download">
     <section class="pb-page-hero">
       <div class="pb-container">
-        <span class="pb-eyebrow">Download</span>
+        <span class="pb-eyebrow">Early build</span>
         <h1>Download ProjBox</h1>
+        <p class="pb-lede">Choose your installer. No account, email, or access code required.</p>
       </div>
     </section>
 
@@ -96,66 +92,29 @@
           <div class="pb-card pb-prose pb-download__card">
             <h2>Installers</h2>
 
-            <!--
-              Installer URLs — public megatherium1/projbox-downloads repo only.
-
-              Windows (live): stable asset name via latest release redirect.
-              https://github.com/megatherium1/projbox-downloads/releases/latest/download/ProjBox-Windows-Setup.exe
-
-              macOS Apple Silicon (live): early-access build.
-              https://github.com/megatherium1/projbox-downloads/releases/latest/download/ProjBox-macOS-Apple-Silicon.dmg
-
-              Intel (pending): https://github.com/megatherium1/projbox-downloads/releases/latest/download/ProjBox-macOS-Intel.dmg
-            -->
-
-            <div class="pb-download__buttons" role="group" aria-label="Available installers">
+            <div class="pb-download__buttons" role="group" aria-label="ProjBox 1.0.0 installers">
               <span class="pb-chromatic-ring-wrap">
-                <a class="pb-btn pb-btn--ghost"
-                   href="https://github.com/megatherium1/projbox-downloads/releases/latest/download/ProjBox-Windows-Setup.exe">
+                <a class="pb-btn pb-installer"
+                   href="https://github.com/megatherium1/projbox-downloads/releases/download/v1.0.0/ProjBox-Windows-Setup.exe">
                   Download for Windows
+                  <span>EXE · 588 MB</span>
                 </a>
               </span>
               <span class="pb-chromatic-ring-wrap">
-                <a class="pb-btn pb-btn--ghost"
-                   href="https://github.com/megatherium1/projbox-downloads/releases/latest/download/ProjBox-macOS-Apple-Silicon.dmg">
-                  Download for macOS — Apple Silicon (M1+)
+                <a class="pb-btn pb-installer"
+                   href="https://github.com/megatherium1/projbox-downloads/releases/download/v1.0.0/ProjBox-macOS-Apple-Silicon.dmg">
+                  Download for Mac
+                  <span>Apple Silicon (M1 or later) · DMG · 145 MB</span>
                 </a>
-              </span>
-              <span class="pb-chromatic-ring-wrap pb-chromatic-ring-wrap--muted">
-                <button type="button" class="pb-btn pb-btn--ghost pb-btn--disabled"
-                        aria-disabled="true" disabled>
-                  Download for macOS — Intel
-                </button>
               </span>
             </div>
-
-            <p class="pb-download__intel-pending">Intel build coming soon.</p>
-
-            <p class="pb-download__note">
-              <b>Windows:</b> Windows SmartScreen may show a warning. This is expected: choose <b>More info → Run anyway</b> to continue. ProjBox runs entirely on your computer, with no account, cloud, or uploads.
-            </p>
-
-            <p class="pb-download__note">
-              <b>macOS:</b> This early-access build is not yet notarized, so macOS may show a security warning on first launch. If blocked, go to <b>System Settings → Privacy &amp; Security → Open Anyway</b>.
-            </p>
-
-            <!-- <p style="margin-top: 24px;"> -->
-              <!-- Thanks, your request was received.  -->
-			
-			<!-- You’ve been added to the ProjBox academic access list.  -->
-			
-			<!-- ProjBox is currently available primarily to select academic institutions and research groups. Professional teams and other interested users can email -->
-              <!-- <a href="mailto:matt@projbox.com">matt@projbox.com</a> to request early access. -->
-            <!-- </p> -->
-
-            <!-- <p> -->
-              <!-- Don't have an access code yet? Request access on the -->
-              <!-- <a href="index.html#access">home page</a>. -->
-            <!-- </p> -->
-
-            <!-- <p style="margin-top: 28px;"> -->
-              <!-- <a class="pb-btn pb-btn--ghost" href="index.html">← Back to home</a> -->
-            <!-- </p> -->
+            <p>Version 1.0.0 · <a href="https://github.com/megatherium1/projbox-downloads/releases/tag/v1.0.0">View release on GitHub</a></p>
+            <div class="pb-download__security">
+              <h3>Before you install</h3>
+              <p><strong>Windows:</strong> SmartScreen may display a warning. The prompt may offer <strong>More info → Run anyway</strong>.</p>
+              <p><strong>macOS:</strong> This build is not notarized. macOS may block the first launch; the system may offer <strong>Open Anyway</strong> under <strong>System Settings → Privacy &amp; Security</strong>.</p>
+              <p>If you’re on a managed device, check with your IT team if installation is blocked.</p>
+            </div>
           </div>
 
           <div class="pb-card pb-prose pb-download__card">
@@ -169,14 +128,16 @@
                 Keep working normally—adding, deleting, or renaming files, editing Excel files, etc.
               </li>
               <li>
-                Run another snapshot to see an elegant summary of what changed in your folder.
+                Run another snapshot to see a summary of what changed in your folder.
               </li>
               <li>
-                <b>Double click</b> individual files in the summary to see
-                differences in each file since your previous snapshot. 
-                <b>This will be your “Eureka” moment.</b>
+                <b>Double-click</b> a supported file in the summary to compare it with its previous version.
               </li>
             </ol>
+            <div class="pb-download__followup">
+              <h3>Release updates and feedback</h3>
+              <p><a href="mailto:matt@projbox.com?subject=ProjBox%20release%20updates">Request release updates by email</a>, or send questions and feedback to <a href="mailto:matt@projbox.com">matt@projbox.com</a>.</p>
+            </div>
           </div>
         </div>
       </div>
