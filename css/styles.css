@@ -762,9 +762,11 @@ main.pb-home + .pb-footer {
   box-shadow: 0 0 12px #6cf3a8;
 }
 
-/* Tracked contact line in the hero gap under the privacy pill. */
+/* Tracked contact line. Block, not inline, so a wide left column
+   cannot park it beside the privacy pill. */
 .pb-contact {
-  display: inline-block;
+  display: block;
+  width: fit-content;
   max-width: 100%;
   margin-top: 28px;
   font-family: "Syne", "Avenir Next", "Segoe UI", sans-serif;
