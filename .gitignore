@@ -1,5 +1,8 @@
 # Internal planning
 docs/
+references/
+references/private/
+private/
 
 # ProjBox snapshot/history folders
 _proj_*/
@@ -20,6 +23,7 @@ desktop.ini
 .env
 .env.*
 *.local
+.cursorignore
 
 # Logs
 *.log
