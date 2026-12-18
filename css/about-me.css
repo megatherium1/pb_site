@@ -190,7 +190,7 @@ body.pb-about .pb-footer {
   line-height: 1.16;
 }
 
-/* references/private/founder.JPEG. The file is 1320×2868 with black
+/* assets/priv/founder.JPEG. The file is 1320×2868 with black
    bars; the picture itself is 1320×2347, and this position crops the bars. */
 .about-letter .photo {
   display: block;
